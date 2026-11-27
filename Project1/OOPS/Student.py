@@ -14,6 +14,11 @@ class Student:
 
 s1 = Student("Rupa", 30) # object
 
+# s1.name = "Rupa"
+# s1.age = 30
+
+print(s1.name)
+
 s1.display()
 print(s1.College)
 
